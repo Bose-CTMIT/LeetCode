@@ -1,5 +1,5 @@
 class Solution {
-    public int[] parent;
+    private int[] parent;
     public String smallestStringWithSwaps(String s, List<List<Integer>> pairs) {
         int n=s.length();
         parent=new int[n];
