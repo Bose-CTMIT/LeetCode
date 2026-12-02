@@ -23,13 +23,13 @@ class Solution {
         }
         return str.toString();
     }
-    public int find(int x){
+    private int find(int x){
         if(parent[x]!=x){
             parent[x]=find(parent[x]);
         }
         return parent[x];
     }
-    public void union(int x,int y){
+    private void union(int x,int y){
         int px=find(x);
         int py=find(y);
         if(px!=py){
