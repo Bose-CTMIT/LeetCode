@@ -1,7 +1,8 @@
 class Solution {
     public List<List<Integer>> permute(int[] nums) {
     List<List<Integer>> res=new ArrayList<>();
-    backtrack(nums,new ArrayList<>(),new boolean[nums.length],res);
+    boolean[] used=new boolean[nums.length];
+    backtrack(nums,new ArrayList<>(),used,res);
     return res;   
     }
     public void backtrack(int[] nums, List<Integer> list, boolean[] used, List<List<Integer>> res){
