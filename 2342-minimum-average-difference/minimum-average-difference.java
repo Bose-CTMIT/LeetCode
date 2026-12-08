@@ -14,6 +14,7 @@ class Solution {
             long lavg=leftsum/(i+1);
             long ravg=(n-1==i)?0:rightsum/(n-i-1);
             long diff=Math.abs(lavg-ravg);
+            if(diff==0) return i;
             if(diff<min){
                 min=diff;
                 res=i;
