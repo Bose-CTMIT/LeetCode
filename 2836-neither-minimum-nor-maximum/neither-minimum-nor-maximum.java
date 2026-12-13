@@ -17,7 +17,7 @@ class Solution {
         int min=Math.min(a,Math.min(b,c));
         return a+b+c-min-max;
         */
-
+        if(nums.length<3) return -1;
         int min= Integer.MAX_VALUE;
         int max= Integer.MIN_VALUE;
         for(int i=0;i<nums.length;i++){
