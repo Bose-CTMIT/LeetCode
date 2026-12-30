@@ -1,6 +1,7 @@
 class Solution {
     public String kthDistinct(String[] arr, int k) {
-        /*Set<String> distinct = new HashSet<>(arr.length);
+        
+        Set<String> distinct = new HashSet<>(arr.length);
         Set<String> seen = new HashSet<>(arr.length);
 
         for (String s : arr) {
@@ -18,8 +19,8 @@ class Solution {
         }
 
         return "";
-        */
-
+        
+        /*
         Map<String, Integer> freq = new HashMap<>(arr.length);
 
         // Pass 1: Count occurrences of each string
@@ -35,5 +36,6 @@ class Solution {
         }
 
         return "";
+        */
     }
 }
